@@ -16,8 +16,8 @@ workflows:
     scripts:
       - name: Confirm In.LAN source revision
         script: |
-          echo "In.LAN source revision v26.11.19.01"
-          test "$(/usr/libexec/PlistBuddy -c 'Print :InLANSourceRevision' InLAN/Resources/Info.plist)" = "v26.11.19.01"
+          echo "In.LAN source revision v26.11.28.01"
+          test "$(/usr/libexec/PlistBuddy -c 'Print :InLANSourceRevision' InLAN/Resources/Info.plist)" = "v26.11.28.01"
           test -f "InLAN/App/AppRootView.swift"
           test -f "InLAN/Networking/NetworkScanner.swift"
       - name: Apply signing profiles

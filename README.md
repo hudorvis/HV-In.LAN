@@ -1,6 +1,6 @@
-# In.LAN v26.11.19.01
+# In.LAN v26.11.28.01
 
-Universal iPhone and iPad app for discovering and monitoring devices on a local IPv4 Wi-Fi or Ethernet network. Build 3 continues In.LAN v26.11.18.01 (Build 2). The bundle ID is `au.h-v.in.lan`, the App Store version is 1.0 and the minimum OS is iOS or iPadOS 17.
+Universal iPhone and iPad app for discovering and monitoring devices on a local IPv4 Wi-Fi or Ethernet network. Build 4 adds the wired network app icon to In.LAN v26.11.19.01 (Build 3). The bundle ID is `au.h-v.in.lan`, the App Store version is 1.0 and the minimum OS is iOS or iPadOS 17.
 
 Open `InLAN.xcodeproj` and select the shared `InLAN` scheme. The GitHub Actions workflow tests the network probe, device state, saved data and subnet ranges, then builds the Debug simulator app and Release device app. The simulator app is available from the workflow run. For a physical device, select your signing team in Xcode or use the Codemagic signing workflow. The App Store Connect integration in `codemagic.yaml` is named `In.LAN`.
 

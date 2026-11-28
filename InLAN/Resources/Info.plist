@@ -7,7 +7,7 @@
     <key>CFBundleExecutable</key>
     <string>$(EXECUTABLE_NAME)</string>
     <key>InLANSourceRevision</key>
-    <string>v26.11.19.01</string>
+    <string>v26.11.28.01</string>
     <key>CFBundleName</key>
     <string>In.LAN</string>
     <key>CFBundleIdentifier</key>
