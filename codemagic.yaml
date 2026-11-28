@@ -1,6 +1,6 @@
 workflows:
   inlan-ios:
-    name: In.LAN iOS
+    name: In.LAN
     max_build_duration: 60
     instance_type: mac_mini_m2
     integrations:
